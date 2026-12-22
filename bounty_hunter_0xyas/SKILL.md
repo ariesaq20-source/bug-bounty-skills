@@ -1,0 +1,11 @@
+# Bounty Hunter 0xYAS (@calbuldelis69 EP1-8)
+- Scope dulu, out of scope = $0. Baca rules, exclusions, wildcard.
+- Anti-duplikat sebelum kerja: cek report sendiri, disclosure publik, GitHub Issues. Tulis ceknya di plan.
+- Target: program baru, sepi hunter, vendor responsif.
+- Deep over wide: 1 target gali dalam, bukan 100 dangkal.
+- 1 database semua: program, temuan, gagal/0, status, siapa kerja apa.
+- Recon: subdomain, aset lama/terlupakan, JS endpoints, mobile API, integrasi.
+- Bug klasik: XSS (stored>reflected), SQLi, IDOR (2 akun sendiri).
+- Modern: JWT, OAuth redirect/state, race condition.
+- Report: judul spesifik, steps, PoC bukti, impact nyata, severity reasoning, remediation. Triager reproduksi menit. No AI-slop.
+- Split agent per channel (self-hosted/platform/VDP) dan role (hunt/verify/report). Human review + reproduksi sebelum submit. Spam junk = nama hitam permanen.
